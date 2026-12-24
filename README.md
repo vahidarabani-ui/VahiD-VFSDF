@@ -1,4 +1,4 @@
-# زیباترین سنسور پنل RTSS
+#RTSS
 ### Most beautiful RTSS Sensor Panel
 
 ![RTSS Sensor Panel Preview](RivaTuner%20Statistics%20Server.png)
